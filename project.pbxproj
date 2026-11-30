@@ -1,0 +1,92 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  A00000000000000000000001 /* Project */ = {
+   isa = PBXProject;
+   attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; };
+   buildConfigurationList = A00000000000000000000010;
+   compatibilityVersion = "Xcode 14.0";
+   developmentRegion = en;
+   hasScannedForEncodings = 0;
+   knownRegions = (en, Base);
+   mainGroup = A00000000000000000000002;
+   productRefGroup = A00000000000000000000004;
+   projectDirPath = "";
+   projectRoot = "";
+   targets = (A00000000000000000000020);
+  };
+  A00000000000000000000002 = { isa = PBXGroup; children = (A00000000000000000000003, A00000000000000000000004); sourceTree = "<group>"; };
+  A00000000000000000000003 = { isa = PBXGroup; children = (
+   A00000000000000000000031, A00000000000000000000032, A00000000000000000000033,
+   A00000000000000000000034, A00000000000000000000035, A00000000000000000000036,
+   A00000000000000000000037, A00000000000000000000038
+  ); path = Sources; sourceTree = "<group>"; };
+  A00000000000000000000004 = { isa = PBXGroup; children = (A00000000000000000000039); name = Products; sourceTree = "<group>"; };
+  A00000000000000000000020 /* NeonRush3D */ = {
+   isa = PBXNativeTarget;
+   buildConfigurationList = A00000000000000000000011;
+   buildPhases = (A00000000000000000000050, A00000000000000000000051, A00000000000000000000052);
+   buildRules = ();
+   dependencies = ();
+   name = NeonRush3D;
+   productName = NeonRush3D;
+   productReference = A00000000000000000000039;
+   productType = "com.apple.product-type.application";
+  };
+  A00000000000000000000031 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+  A00000000000000000000032 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+  A00000000000000000000033 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+  A00000000000000000000034 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSceneDelegate.swift; sourceTree = "<group>"; };
+  A00000000000000000000035 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDView.swift; sourceTree = "<group>"; };
+  A00000000000000000000036 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+  A00000000000000000000037 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterfacePreferences.swift; sourceTree = "<group>"; };
+  A00000000000000000000038 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ../Resources/Info.plist; sourceTree = "<group>"; };
+  A00000000000000000000039 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeonRush3D.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  A00000000000000000000050 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+   A00000000000000000000061, A00000000000000000000062, A00000000000000000000063,
+   A00000000000000000000064, A00000000000000000000065, A00000000000000000000066,
+   A00000000000000000000067
+  ); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000051 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000052 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000061 = { isa = PBXBuildFile; fileRef = A00000000000000000000031; };
+  A00000000000000000000062 = { isa = PBXBuildFile; fileRef = A00000000000000000000032; };
+  A00000000000000000000063 = { isa = PBXBuildFile; fileRef = A00000000000000000000033; };
+  A00000000000000000000064 = { isa = PBXBuildFile; fileRef = A00000000000000000000034; };
+  A00000000000000000000065 = { isa = PBXBuildFile; fileRef = A00000000000000000000035; };
+  A00000000000000000000066 = { isa = PBXBuildFile; fileRef = A00000000000000000000036; };
+  A00000000000000000000067 = { isa = PBXBuildFile; fileRef = A00000000000000000000037; };
+  A00000000000000000000010 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000070, A00000000000000000000071); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A00000000000000000000011 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000072, A00000000000000000000073); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A00000000000000000000070 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 12.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+  A00000000000000000000071 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 12.0; SWIFT_VERSION = 5.0; }; name = Release; };
+  A00000000000000000000072 = { isa = XCBuildConfiguration; buildSettings = {
+   INFOPLIST_FILE = Resources/Info.plist;
+   GENERATE_INFOPLIST_FILE = NO;
+   PRODUCT_BUNDLE_IDENTIFIER = com.example.NeonRush3D;
+   PRODUCT_NAME = "$(TARGET_NAME)";
+   TARGETED_DEVICE_FAMILY = "1,2";
+   IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+   SWIFT_VERSION = 5.0;
+   SDKROOT = iphoneos;
+   CODE_SIGN_STYLE = Automatic;
+   SWIFT_EMIT_LOC_STRINGS = NO;
+  }; name = Debug; };
+  A00000000000000000000073 = { isa = XCBuildConfiguration; buildSettings = {
+   INFOPLIST_FILE = Resources/Info.plist;
+   GENERATE_INFOPLIST_FILE = NO;
+   PRODUCT_BUNDLE_IDENTIFIER = com.example.NeonRush3D;
+   PRODUCT_NAME = "$(TARGET_NAME)";
+   TARGETED_DEVICE_FAMILY = "1,2";
+   IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+   SWIFT_VERSION = 5.0;
+   SDKROOT = iphoneos;
+   CODE_SIGN_STYLE = Automatic;
+   SWIFT_EMIT_LOC_STRINGS = NO;
+  }; name = Release; };
+ };
+ rootObject = A00000000000000000000001;
+}
